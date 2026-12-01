@@ -1,27 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Dosen – Ratnah Kurniati MA, S.Pd., M.Pd.</title>
+<style>
+/* =====================================================
+   Portofolio Dosen – Ratnah Kurniati MA, S.Pd., M.Pd.
+   File: style.css (dipakai oleh index.html)
+   1. Variabel warna & font (:root)
+   2. Reset dasar
+   3. Hero / header
+   4. Layout & seksi
+   5. Komponen (statistik, timeline, kartu, daftar)
+   6. Responsif & cetak
+   ===================================================== */
+
+/* 1. Variabel: dibaca lewat var(--nama) di seluruh file */
 :root{
   --bg:#f5f9ff;--surface:#fff;--text:#1d2433;--muted:#5d6678;--line:#d6e4f5;
   --primary:#1565c0;--accent:#42a5f5;--hero1:#1e6fc0;--hero2:#4a9be0;
   --radius:14px;--shadow:0 4px 18px rgba(20,40,70,.08);
   --font:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
 }
+/* 2. Reset dasar */
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.65}
 a{color:var(--primary);text-decoration:none}
 
-/* Hero */
+/* 3. Hero */
 .hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:0 1.25rem 4rem}
 .nav{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;padding:1.25rem 0;font-size:.9rem}
 .nav a{color:rgba(255,255,255,.85);padding:.2rem 0;border-bottom:2px solid transparent}
 .nav a:hover{color:#fff;border-color:var(--accent)}
 .hero-inner{max-width:1000px;margin:3rem auto 0;display:flex;gap:2rem;align-items:center}
-.avatar{flex:0 0 120px;height:120px;border-radius:50%;background:rgba(255,255,255,.15);border:3px solid var(--accent);display:grid;place-items:center;font-size:2.4rem;font-weight:700;letter-spacing:.05em}
+.avatar{position:relative;overflow:hidden;flex:0 0 130px;height:130px;border-radius:50%;background:rgba(255,255,255,.15);border:3px solid var(--accent);display:grid;place-items:center;font-size:2.4rem;font-weight:700;letter-spacing:.05em}
 .eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;color:var(--accent);font-weight:600}
 .hero h1{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.2;margin:.3rem 0}
 .role{opacity:.95;font-weight:500}
 .tagline{margin-top:.8rem;max-width:620px;opacity:.85}
 
-/* Layout */
+/* 4. Layout */
 main{max-width:1000px;margin:-2rem auto 0;padding:0 1.25rem 3rem}
 section{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:2rem;margin-bottom:1.5rem;scroll-margin-top:1rem}
 h2{font-size:1.4rem;margin-bottom:1.1rem;padding-left:.8rem;border-left:5px solid var(--accent)}
@@ -33,7 +53,7 @@ h3{font-size:1.02rem;line-height:1.4}
 .badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:.15rem .8rem;border-radius:99px;font-size:.8rem;font-weight:600}
 @media (max-width:720px){.badges{justify-content:center}}
 
-/* Stats */
+/* 5. Komponen: Stats */
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.8rem;margin-bottom:1.2rem}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center}
 .stat b{display:block;font-size:2rem;color:var(--primary);line-height:1.1}
@@ -66,7 +86,7 @@ h3{font-size:1.02rem;line-height:1.4}
 .btn:hover{opacity:.9}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:1.5rem}
 
-/* Responsive */
+/* 6. Responsive */
 @media (max-width:720px){
   .hero-inner{flex-direction:column;text-align:center;margin-top:1.5rem}
   .two{grid-template-columns:1fr}
@@ -82,3 +102,191 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:1.5rem}
 .year summary{cursor:pointer;padding:.7rem 1rem;font-weight:700;color:var(--primary)}
 .year summary small{color:var(--muted);font-weight:400}
 .year .list{padding:0 1rem .6rem}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav class="nav">
+    <a href="#ringkasan">Ringkasan</a><a href="#pendidikan">Pendidikan</a><a href="#mengajar">Mengajar</a><a href="#penelitian">Penelitian</a>
+    <a href="#pengabdian">Pengabdian</a><a href="#publikasi">Publikasi</a><a href="#profesional">Peran</a><a href="#prestasi">Prestasi</a><a href="#kontak">Kontak</a>
+  </nav>
+  <div class="hero-inner">
+    <div class="avatar"><img src="foto.jpg" alt="Foto Ratnah Kurniati MA, S.Pd., M.Pd." onerror="this.remove()">RK</div>
+    <div>
+      <p class="eyebrow">Portofolio Dosen</p>
+      <h1>Ratnah Kurniati MA, S.Pd., M.Pd.</h1>
+      <p class="role">Lektor (III/c) · Pendidikan Matematika · PSDKU Universitas Pattimura, Maluku Barat Daya</p>
+      <p class="badges"><span>Lektor · Gol. III/c</span><span>No. Sertifikasi 21-001039-0229</span><span>NIDN 0931089101</span></p>
+      <p class="tagline">Berfokus pada etnomatematika kepulauan, media pembelajaran digital, gamifikasi, GeoGebra, dan pemanfaatan kecerdasan buatan di pulau-pulau kecil perbatasan.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="ringkasan">
+  <h2>Ringkasan Kegiatan</h2>
+  <div class="stats">
+    <div class="stat"><b>10+</b><span>Tahun mengajar</span></div>
+    <div class="stat"><b>30</b><span>Artikel ilmiah</span></div>
+    <div class="stat"><b>8</b><span>Buku</span></div>
+    <div class="stat"><b>6</b><span>Penelitian</span></div>
+    <div class="stat"><b>6</b><span>Pengabdian</span></div>
+    <div class="stat"><b>3</b><span>Jurnal (reviewer)</span></div>
+    <div class="stat"><b>4</b><span>HKI</span></div>
+  </div>
+  <p>Saya mengajar di program studi Pendidikan Matematika sejak 2015, dan kini berjabatan fungsional Lektor (III/c). Selama lima tahun terakhir (2022–2026), saya aktif dalam tridarma perguruan tinggi: meneliti etnomatematika dan media pembelajaran, mengabdi melalui pelatihan guru di Pulau Moa, Pulau Lakor, dan sekitarnya, serta menulis artikel dan buku ajar yang mendukung pembelajaran matematika di wilayah kepulauan.</p>
+</section>
+
+<section id="pendidikan">
+  <h2>Riwayat Pendidikan</h2>
+  <div class="timeline">
+    <article class="item"><time>2013 – 2015</time><h3>S2 Pendidikan Matematika</h3><p>Universitas Negeri Malang</p><p class="note">Tesis: Strategi siswa kelas VII dalam membandingkan dan mengurutkan bilangan rasional.</p></article>
+    <article class="item"><time>2009 – 2013</time><h3>S1 Pendidikan Matematika (International Class Program)</h3><p>Universitas Negeri Makassar</p><p class="note">Skripsi: Students’ Misconceptions of Integers, Their Operations and Their Properties in Junior High School.</p></article>
+  </div>
+</section>
+
+<section id="mengajar">
+  <h2>Pengalaman Mengajar dan Jabatan</h2>
+  <div class="timeline">
+    <article class="item"><time>2022 – sekarang</time><h3>Dosen Pendidikan Matematika</h3><p>Universitas Pattimura, PSDKU Maluku Barat Daya</p><p class="note">Jabatan fungsional Lektor (III/c) · No. Sertifikasi 21-001039-0229</p></article>
+    <article class="item"><time>April – Juli 2024</time><h3>Dosen Pengampu, Program Praktisi Mengajar Angkatan 4</h3><p>Mata kuliah Strategi Belajar dan Pembelajaran Matematika</p><p class="note">Diselenggarakan oleh Direktorat Sumber Daya, Direktorat Jenderal Pendidikan Tinggi, Riset, dan Teknologi, Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi.</p></article>
+    <article class="item"><time>2015 – 2022</time><h3>Dosen Program Studi Pendidikan Matematika</h3><p>Universitas Pejuang Republik Indonesia (UPRI), Makassar</p><p class="note">Mengampu perkuliahan di FKIP dan mengembangkan modul Media Pembelajaran (didanai Dikti, 2022).</p></article>
+  </div>
+</section>
+
+<section id="penelitian">
+  <h2>Pengalaman Penelitian</h2>
+  <div class="grid">
+    <article class="card"><span class="tag">2025</span><h3>Kuis Digital Etnomatematika dengan Gamifikasi di Blooket</h3><p>Penelitian Dasar Unggulan Unpatti</p></article>
+    <article class="card"><span class="tag">2024</span><h3>Analisis Kesalahan Siswa SMP se-Pulau Moa pada Soal Literasi Matematika Berbasis Etnomatematika</h3><p>Penelitian Dasar Unggulan Unpatti</p></article>
+    <article class="card"><span class="tag">2024</span><h3>Literasi Membaca dan Pemecahan Masalah Matematika Siswa SMP Negeri 2 Tiakur</h3><p>Penelitian Dasar Unggulan Unpatti</p></article>
+    <article class="card"><span class="tag">2024</span><h3>Ethnomathematics of Small Border Islands: Lutur Batu on Moa Island</h3><p>PSDKU Unpatti Kab. Maluku Barat Daya</p></article>
+    <article class="card"><span class="tag">2023</span><h3>Buku Referensi Penggunaan GeoGebra dalam Pembuatan Media Pembelajaran</h3><p>PSDKU Unpatti Kab. Maluku Barat Daya</p></article>
+    <article class="card"><span class="tag">2022</span><h3>Modul Macromedia Flash pada Mata Kuliah Media Pembelajaran</h3><p>Hibah BIMA · Kemendiktisaintek melalui DPPM</p></article>
+  </div>
+<p class="note">Hibah BIMA: pendanaan Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemendiktisaintek) melalui Direktorat Penelitian dan Pengabdian kepada Masyarakat (DPPM).</p>
+</section>
+
+<section id="pengabdian">
+  <h2>Pengabdian kepada Masyarakat</h2>
+  <div class="grid">
+    <article class="card"><span class="tag">2026</span><h3>Penguatan Kompetensi Guru dalam Pembinaan Olimpiade Matematika melalui GeoGebra dan AI</h3><p>Pulau-pulau kecil perbatasan</p></article>
+    <article class="card"><span class="tag">2025</span><h3>Pembelajaran Inovatif dengan Memanfaatkan Kecerdasan Buatan</h3><p>Hibah BIMA · Kemendiktisaintek melalui DPPM</p></article>
+    <article class="card"><span class="tag">2025</span><h3>Pelatihan Inovasi Pembelajaran Matematika Berbasis Gamifikasi dan Etnomatematika untuk Guru SMK di Pulau Moa</h3><p>Perguruan Tinggi</p></article>
+    <article class="card"><span class="tag">2024</span><h3>Pendampingan LKPD Berbasis Etnosains Berbantuan AI untuk Merdeka Belajar</h3><p>Hibah BIMA · Kemendiktisaintek melalui DPPM</p></article>
+    <article class="card"><span class="tag">2024</span><h3>Pelatihan Gimkit sebagai Media Pembelajaran untuk Guru SMP se-Kecamatan Moa</h3><p>Perguruan Tinggi</p></article>
+    <article class="card"><span class="tag">2023</span><h3>Media Pembelajaran Etnomatematika Berbantuan GeoGebra di Kecamatan Pulau Lakor</h3><p>PSDKU Unpatti Kab. Maluku Barat Daya</p></article>
+  </div>
+<p class="note">Hibah BIMA: pendanaan Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemendiktisaintek) melalui Direktorat Penelitian dan Pengabdian kepada Masyarakat (DPPM).</p>
+</section>
+
+<section id="publikasi">
+  <h2>Publikasi, Buku, dan HKI</h2>
+  <h3 class="sub">Artikel ilmiah (30 artikel, 2022–2026)</h3>
+  <p class="note">Klik judul untuk membuka artikel di Google Scholar.</p>
+  <details class="year" open><summary>2026 <small>(1 artikel)</small></summary>
+  <ul class="list">
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pembelajaran%20Matematika%20Interaktif%20Berbantuan%20Media%20Pembelajaran%20Farmquest%22" target="_blank" rel="noopener">Pembelajaran Matematika Interaktif Berbantuan Media Pembelajaran Farmquest</a><br><em>Jurnal Masyarakat Madani Indonesia 5(1), 345–354</em></li>
+  </ul>
+  </details>
+  <details class="year" open><summary>2025 <small>(10 artikel)</small></summary>
+  <ul class="list">
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pemberdayaan%20Guru%203T%20Melalui%20Modul%20Ajar%20Etnosains%20Berbasis%20Media%20Digital%22" target="_blank" rel="noopener">Pemberdayaan Guru 3T Melalui Modul Ajar Etnosains Berbasis Media Digital</a><br><em>Jurnal Altifani 6(1), 61–69</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22The%20Design%20and%20Development%20of%20FarmQuest%20as%20an%20Innovative%20Learning%20Media%22" target="_blank" rel="noopener">The Design and Development of FarmQuest as an Innovative Learning Media</a><br><em>AlphaMath: Journal of Mathematics Education 11(2), 119–138</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Analisis%20Bibliometrik%20Tren%20Penelitian%20Scopus%20Tentang%20Etnomatematika%20Tahun%201984-2024%22" target="_blank" rel="noopener">Analisis Bibliometrik Tren Penelitian Scopus Tentang Etnomatematika Tahun 1984-2024</a><br><em>Supermat: Jurnal Pendidikan Matematika 9(1), 14–28</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pembelajaran%20Berorientasi%20Computational%20Thinking%20Berbantuan%20Geogebra%20pada%20Guru%20Matematika%20SMP%20Kecamatan%20Moa%22" target="_blank" rel="noopener">Pembelajaran Berorientasi Computational Thinking Berbantuan Geogebra pada Guru Matematika SMP Kecamatan Moa</a><br><em>Jurnal Masyarakat Madani Indonesia 4(2), 199–209</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Developing%20ethnomathematics-based%20digital%20quizzes%20with%20gamification%20on%20the%20Blooket%20platform%22" target="_blank" rel="noopener">Developing ethnomathematics-based digital quizzes with gamification on the Blooket platform</a><br><em>Jurnal Math Educator Nusantara 11(2), 292–306</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Beach%20pebbles%20as%20a%20Learning%20Media%3A%20A%20Case%20Study%20of%20a%20Prospective%20Elementary%20School%20Teacher%22" target="_blank" rel="noopener">Beach pebbles as a Learning Media: A Case Study of a Prospective Elementary School Teacher</a><br><em>Journal of Education for Sustainability and Diversity 3(2), 384–397</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pengembangan%20Kartu%20Uno%20Sebagai%20Media%20Pembelajaran%20Matematika%20Dikaitkan%20Dengan%20Permainan%20Tradisional%22" target="_blank" rel="noopener">Pengembangan Kartu Uno Sebagai Media Pembelajaran Matematika Dikaitkan Dengan Permainan Tradisional</a><br><em>Prismatika 7(2)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Analysis%20of%20Students%27%20Errors%20in%20Solving%20Ethnomathematics-Based%20Mathematical%20Literacy%20Problem%20in%20Moa%20Island%22" target="_blank" rel="noopener">Analysis of Students’ Errors in Solving Ethnomathematics-Based Mathematical Literacy Problem in Moa Island</a><br><em>MaPan: Jurnal Matematika dan Pembelajaran 13(1)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Inovasi%20Pembelajaran%20Matematika%3A%20Program%20Kreatif%20Dan%20Interaktif%20Di%20Pulau%20Terluar%20Indonesia%22" target="_blank" rel="noopener">Inovasi Pembelajaran Matematika: Program Kreatif Dan Interaktif Di Pulau Terluar Indonesia</a><br><em>Masyarakat: Jurnal Pengabdian 2(1), 123–132</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pelatihan%20Media%20Pembelajaran%20Matematika%20Berbasis%20Canva%20di%20SD%20Tiakur%22" target="_blank" rel="noopener">Pelatihan Media Pembelajaran Matematika Berbasis Canva di SD Tiakur</a><br><em>Amirul Bangun Bangsa Publishing</em></li>
+  </ul>
+  </details>
+  <details class="year"><summary>2024 <small>(9 artikel)</small></summary>
+  <ul class="list">
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Development%20of%20the%20GeoGebra%27s%20Guidebook%20in%20Creating%20Mathematics%20Learning%20Media%20Based%20on%20Ethnomathematics%22" target="_blank" rel="noopener">Development of the GeoGebra’s Guidebook in Creating Mathematics Learning Media Based on Ethnomathematics</a><br><em>Bulletin of Applied Mathematics and Mathematics Education 4(1)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Ethnomathematics%20Of%20Small%20Border%20Islands%3A%20Lutur%20Batu%20On%20Moa%20Island%22" target="_blank" rel="noopener">Ethnomathematics Of Small Border Islands: Lutur Batu On Moa Island</a><br><em>BAREKENG 18(1)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Dynamical%20system%20for%20tuberculosis%20outbreak%20with%20vaccination%20treatment%20and%20different%20interventions%20on%20the%20burden%20of%20drug%20resistance%22" target="_blank" rel="noopener">Dynamical system for tuberculosis outbreak with vaccination treatment and different interventions on the burden of drug resistance</a><br><em>Jambura Journal of Biomathematics 5(1)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Python%20in%20Ordinary%20Differential%20Equations%20Learning%22" target="_blank" rel="noopener">Python in Ordinary Differential Equations Learning</a><br><em>BAREKENG 18(4)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22An%20Analysis%20of%20Mathematics%20Education%20Students%20Errors%20in%20Solving%20PISA%20Adaptation%20Test%22" target="_blank" rel="noopener">An Analysis of Mathematics Education Students Errors in Solving PISA Adaptation Test</a><br><em>AlphaMath 10(1)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pelatihan%20Soal-Soal%20Olimpiade%20Matematika%20Tingkat%20Sekolah%20Dasar%20Pada%20SD%20Negeri%20325%20Maluku%20Tengah%22" target="_blank" rel="noopener">Pelatihan Soal-Soal Olimpiade Matematika Tingkat Sekolah Dasar Pada SD Negeri 325 Maluku Tengah</a><br><em>PAKEM 4(1), 59–65</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pelatihan%20pemanfaatan%20gimkit%20sebagai%20media%20pembelajaran%20untuk%20guru%20matematika%20SMP%20se-kecamatan%20Moa%22" target="_blank" rel="noopener">Pelatihan pemanfaatan gimkit sebagai media pembelajaran untuk guru matematika SMP se-kecamatan Moa</a><br><em>ABDIMASY 5(2), 102–110</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pemanfaatan%20Sampah%20sebagai%20Media%20Pembelajaran%20di%20Pulau%20Kecil%20Perbatasan%22" target="_blank" rel="noopener">Pemanfaatan Sampah sebagai Media Pembelajaran di Pulau Kecil Perbatasan</a><br><em>Jurnal Masyarakat Madani Indonesia 3(3), 229–237</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pemberdayaan%20Himpunan%20Mahasiswa%20Program%20Studi%20%28HMPS%29%20Dalam%20Upaya%20Mengurangi%20Jumlah%20Anak%20Putus%20Sekolah%20Di%20Pulau-Pulau%20Kecil%20Perbatasan%22" target="_blank" rel="noopener">Pemberdayaan Himpunan Mahasiswa Program Studi (HMPS) Dalam Upaya Mengurangi Jumlah Anak Putus Sekolah Di Pulau-Pulau Kecil Perbatasan</a><br><em>MENGABDI 2(3), 16–25</em></li>
+  </ul>
+  </details>
+  <details class="year"><summary>2023 <small>(9 artikel)</small></summary>
+  <ul class="list">
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Kesalahan%20Mahasiswa%20dalam%20Menggambar%20Grafik%20Fungsi%20Pertidaksamaan%20Linear%22" target="_blank" rel="noopener">Kesalahan Mahasiswa dalam Menggambar Grafik Fungsi Pertidaksamaan Linear</a><br><em>Sora Journal of Mathematics Education 4(1), 1–9</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pengaruh%20Kemandirian%20Belajar%20terhadap%20Hasil%20Belajar%20Pemrograman%20Mahasiswa%20Kepulauan%22" target="_blank" rel="noopener">Pengaruh Kemandirian Belajar terhadap Hasil Belajar Pemrograman Mahasiswa Kepulauan</a><br><em>Jurnal Pendidikan Tambusai 7(1), 4407–4412</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Dynamical%20System%20For%20Ebola%20Outbreak%20Within%20Quarantine%20And%20Vaccination%20Treatments%22" target="_blank" rel="noopener">Dynamical System For Ebola Outbreak Within Quarantine And Vaccination Treatments</a><br><em>BAREKENG, 615–624</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Dynamical%20system%20for%20covid-19%20outbreak%20within%20vaccination%20treatment%22" target="_blank" rel="noopener">Dynamical system for covid-19 outbreak within vaccination treatment</a><br><em>BAREKENG 17(2)</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Systematic%20Literature%20Review%20%28SLR%29%3A%20Pemanfaatan%20Software%20Geogebra%20dalam%20Pembelajaran%20Matematika%22" target="_blank" rel="noopener">Systematic Literature Review (SLR): Pemanfaatan Software Geogebra dalam Pembelajaran Matematika</a><br><em>Jurnal Review Pendidikan dan Pengajaran 6(4), 3275–3287</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Systematic%20Literature%20Review%20%28SLR%29%20of%20Technology%20in%20Mathematics%20Learning%20During%20the%20Last%20Decade%22" target="_blank" rel="noopener">Systematic Literature Review (SLR) of Technology in Mathematics Learning During the Last Decade</a><br><em>MaPan 11(2), 386–402</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pengabdian%20Mahasiswa%20Melalui%20Program%20Bimbingan%20Belajar%20Pada%20Siswa%20SD%20Inpres%20Werwaru%22" target="_blank" rel="noopener">Pengabdian Mahasiswa Melalui Program Bimbingan Belajar Pada Siswa SD Inpres Werwaru</a><br><em>Jurnal Masyarakat Madani Indonesia 2(3), 221–227</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Meningkatkan%20Hasil%20Belajar%20Melalui%20Program%20Bimbingan%20Belajar%20pada%20Siswa%20SD%20Kristen%20Upunyor%22" target="_blank" rel="noopener">Meningkatkan Hasil Belajar Melalui Program Bimbingan Belajar pada Siswa SD Kristen Upunyor</a><br><em>Jurnal Masyarakat Madani Indonesia 2(4), 406–410</em></li>
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Pelatihan%20Media%20Pembelajaran%20Matematika%20Berbasis%20Etnomatematika%20Berbantuan%20Software%20Geogebra%20Di%20Kecamatan%20Pulau%20Lakor%22" target="_blank" rel="noopener">Pelatihan Media Pembelajaran Matematika Berbasis Etnomatematika Berbantuan Software Geogebra Di Kecamatan Pulau Lakor</a><br><em>PAKEM 3(2), 179–183</em></li>
+  </ul>
+  </details>
+  <details class="year"><summary>2022 <small>(1 artikel)</small></summary>
+  <ul class="list">
+    <li><a href="https://scholar.google.com/scholar?q=intitle%3A%22Development%20of%20Macromedia%20Flash%20Module%20in%20Learning%20Media%20Course%2C%20Faculty%20of%20Teacher%20Training%20and%20Education%2C%20University%20of%20Pejuang%20Republik%20Indonesia%22" target="_blank" rel="noopener">Development of Macromedia Flash Module in Learning Media Course, Faculty of Teacher Training and Education, University of Pejuang Republik Indonesia</a><br><em>MaPan 10(2), 366–384</em></li>
+  </ul>
+  </details>
+
+  <div class="two">
+    <div>
+      <h3 class="sub">Buku (2022–2025)</h3>
+      <ul class="list">
+        <li><span>2025</span> Matematika dalam Fisika dan Teknik</li>
+        <li><span>2025</span> Integrasi AI dalam Pembelajaran Berbasis Etnosains</li>
+        <li><span>2025</span> Pendidikan Matematika</li>
+        <li><span>2024</span> Teori-teori Dasar Matematika</li>
+        <li><span>2023</span> Penggunaan GeoGebra dalam Pembuatan Media Pembelajaran Matematika Berbasis Etnomatematika Kepulauan</li>
+        <li><span>2022</span> Misconceptions in Integers; Macromedia Flash 8; Media PowerPoint terhadap Hasil Belajar TIK</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="sub">Hak Kekayaan Intelektual</h3>
+      <ul class="list">
+        <li><span>2025</span> FarmQuest as an Innovative Learning Media (alat peraga)</li>
+        <li><span>2025</span> Matematika dalam Fisika dan Teknik (buku)</li>
+        <li><span>2025</span> Pendidikan Matematika (buku)</li>
+        <li><span>2024</span> Teori-teori Dasar Matematika (buku)</li>
+      </ul>
+      <h3 class="sub">Presentasi oral</h3>
+      <ul class="list"><li><span>2024</span> Beach pebbles as a Learning Media — Universitas Negeri Malang</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="profesional">
+  <h2>Peran Profesional</h2>
+  <div class="grid">
+    <article class="card"><span class="tag">2025</span><h3>Peserta Talent Scouting</h3><p>Pengalaman mengikuti seleksi talent scouting tahun 2025</p></article>
+    <article class="card"><span class="tag">Reviewer</span><h3>Jurnal Penelitian</h3><p>Al Asma (SINTA 3)<br>MaPan (SINTA 3)</p></article>
+    <article class="card"><span class="tag">Reviewer</span><h3>Jurnal Pengabdian</h3><p>Matappa (SINTA 4)</p></article>
+  </div>
+</section>
+
+<section id="prestasi">
+  <h2>Prestasi dan Penghargaan</h2>
+  <div class="award">
+    <div class="medal" aria-hidden="true">🏆</div>
+    <div><h3>Juara I Lomba Poster Ilmiah</h3><p>Dies Natalis ke-61 Universitas Pattimura · 2024</p></div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2>Kontak</h2>
+  <p>Universitas Pattimura, PSDKU Maluku Barat Daya — Jln. Kampung Babar, Kota Tiakur</p>
+  <p><a class="btn" href="mailto:ratnah.kurniati@lecturer.unpatti.ac.id">ratnah.kurniati@lecturer.unpatti.ac.id</a></p>
+</section>
+</main>
+
+<footer>© 2026 Ratnah Kurniati MA, S.Pd., M.Pd. · Lektor (III/c) · NIDN 0931089101</footer>
+</body>
+</html>
